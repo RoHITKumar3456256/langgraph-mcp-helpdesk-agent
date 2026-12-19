@@ -1,0 +1,13 @@
+langgraph>=0.6,<2
+langchain-core>=0.3
+langchain-google-genai>=2.1
+langchain-groq>=0.3
+langchain-mcp-adapters>=0.1.9
+mcp>=1.9,<2
+chromadb>=0.5.5
+sentence-transformers>=3.0
+groq>=0.13
+edge-tts>=6.1.12
+streamlit>=1.40
+psycopg2-binary>=2.9
+python-dotenv>=1.0
