@@ -3,7 +3,7 @@
 A Dockerized helpdesk agent that answers HR/IT policy questions from documents (RAG), looks up live employee data through an MCP server backed by PostgreSQL, creates tickets, and works by **text and voice** behind one shared set of guardrails.
 
 - **Agent:** LangGraph (Python 3.12) with explicit guardrail nodes
-- **LLM:** Gemini `gemini-2.5-flash`, automatic fallback to Groq `llama-3.3-70b-versatile` (also used directly when no Gemini key is set)
+- **LLM:** Gemini `gemini-2.5-flash`, automatic fallback to Groq `openai/gpt-oss-120b` (also used directly when no Gemini key is set)
 - **RAG:** ChromaDB (persistent) + `all-MiniLM-L6-v2`, section-level chunks with `source` / `section` metadata
 - **MCP:** FastMCP server over SSE (port 8001) → PostgreSQL 16, consumed through `langchain-mcp-adapters`
 - **Voice:** Groq Whisper `whisper-large-v3-turbo` (STT) + `edge-tts` (TTS, no key)
